@@ -545,7 +545,6 @@ This project is distributed under the MIT License. See the [LICENSE](LICENSE) fi
 > 💡 **Core Philosophy**: Transform AI from a command executor into a partner capable of **understanding and utilizing deep project knowledge** automatically and efficiently.
 
 **Version**: 0.2.0 (Bug Fixing & Enhanced Detection)  
-**Repository**: https://github.com/khanhbkqt/cursor-rules-agent  
 **Last Updated**: January 2025
 
 ### 🚀 Quick Links
